@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @UzwalKumar
-- 👀 I’m interested in gaming and animmations
+- 👀 I’m interested in gaming and animations
 - 🌱 I’m currently learning artificial intelligence and machine learning
 - 💞️ I’m looking to collaborate on any simple and exciting coding projects
 - 📫 How to reach me - my email...uzwalkumar0522@gmail.com
